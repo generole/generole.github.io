@@ -33,3 +33,24 @@ footer nav{margin:12px 0}.small{font-size:.9rem;color:var(--muted)}
 .tbl-wrap{overflow-x:auto;margin:20px 0}.tbl{border-collapse:collapse;width:100%;font-size:.95rem}
 .tbl th,.tbl td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
 .tbl th{background:var(--cream);color:var(--green)}
+
+/* Recipe post sidebar */
+.post-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:44px;align-items:start}
+.post-layout>*{grid-column:1;min-width:0}
+.post-layout>.sidebar{grid-column:2;grid-row:1}
+.sidebar{position:sticky;top:24px;display:grid;gap:22px}
+.side-box{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.side-box h2{font-size:1.25rem;margin:0 0 12px}
+.side-cats{list-style:none;margin:0;padding:0}
+.side-cats li{border-top:1px solid var(--line)}
+.side-cats li:first-child{border-top:0}
+.side-cats a{display:block;padding:7px 0;text-decoration:none;font-weight:700;font-size:.95rem}
+.side-cats a:hover{color:var(--orange)}
+.side-pop{display:grid;gap:14px}
+.side-pop a{display:flex;gap:12px;align-items:center;text-decoration:none}
+.side-pop img{width:72px;height:54px;object-fit:cover;border-radius:10px;flex:none}
+.side-pop span{font-weight:700;font-size:.95rem;line-height:1.35;color:var(--green2)}
+.side-pop a:hover span{color:var(--orange)}
+.side-all{display:inline-block;margin-top:14px;font-weight:800;text-decoration:none}
+.side-all:hover{color:var(--orange)}
+@media(max-width:900px){.post-layout{grid-template-columns:minmax(0,1fr)}.post-layout>.sidebar{grid-column:1;grid-row:auto}.sidebar{position:static}}
