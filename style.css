@@ -21,3 +21,10 @@ ol.steps li{margin-bottom:16px}ul.ing li{margin-bottom:6px}
 .index-list{columns:2;column-gap:40px;padding-left:18px}@media(max-width:640px){.index-list{columns:1}}
 footer{border-top:1px solid var(--line);background:var(--cream);padding:36px 0;margin-top:20px}
 footer nav{margin:12px 0}.small{font-size:.9rem;color:var(--muted)}
+
+/* All Recipes card index */
+.recipe-group{scroll-margin-top:24px}.cat-count{font-family:Karla,system-ui,sans-serif;font-size:.85rem;font-weight:700;color:var(--muted);white-space:nowrap}
+.all-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.tile p.tile-cat{color:var(--orange);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.68rem;margin:0 0 4px}
+.tile:hover{border-color:var(--orange)}
+@media(max-width:640px){.all-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.all-grid .tile div{padding:10px 12px}.all-grid .tile h3{font-size:1rem}}
