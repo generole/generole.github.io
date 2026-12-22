@@ -1,0 +1,46 @@
+# Generole
+
+Generole is a recipe website with easy, family-friendly dinner and dessert recipes. Each recipe page includes ingredients, step-by-step instructions, cooking times and temperatures, variations, storage guidance and answers to common questions. Recipe images are AI-generated illustrations of the finished dish.
+
+The site currently contains 229 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
+
+## Main pages
+
+- [Home](https://generole.github.io/): latest and featured recipes
+- [All Recipes](https://generole.github.io/all-recipes/): every recipe on the site
+- [About](https://generole.github.io/about/)
+- [Contact](https://generole.github.io/contact/)
+
+## Recipe categories
+
+- [Air Fryer Recipes](https://generole.github.io/category/air-fryer-recipes/)
+- [Breakfast Recipes](https://generole.github.io/category/breakfast-recipes/)
+- [Cake & Cookie](https://generole.github.io/category/cake-cookie/)
+- [Casseroles](https://generole.github.io/category/casseroles/)
+- [Chicken Recipes](https://generole.github.io/category/chicken-recipes/)
+- [Chicken Tender Recipes](https://generole.github.io/category/chicken-tender-recipes/)
+- [Crockpot Recipes](https://generole.github.io/category/crockpot-recipes/)
+- [Desserts](https://generole.github.io/category/desserts/)
+- [Dinner Recipes](https://generole.github.io/category/dinner-recipes/)
+- [Easy Bread Recipes](https://generole.github.io/category/easy-bread-recipes/)
+- [Lunch Recipes](https://generole.github.io/category/lunch-recipes/)
+- [Lunch Steak Recipes](https://generole.github.io/category/lunch-steak-recipes/)
+- [Pasta](https://generole.github.io/category/pasta/)
+- [Salads](https://generole.github.io/category/salads/)
+- [Soup](https://generole.github.io/category/soup/)
+- [Steak Recipes](https://generole.github.io/category/steak-recipes/)
+
+## Chicken tender recipes
+
+- [Chicken Tender Recipes](https://generole.github.io/category/chicken-tender-recipes/): guide to crispy, baked, air-fried and slow-cooked chicken tenders
+- [Air Fryer Chicken Tenders, Crispy in 10 Minutes](https://generole.github.io/air-fryer-chicken-tender-recipes/)
+- [Oven-Baked Chicken Tenders with Panko Crust](https://generole.github.io/oven-baked-chicken-tender-recipes/)
+- [Crockpot Chicken Tenders in Garlic Butter Sauce](https://generole.github.io/crockpot-chicken-tender-recipes/)
+- [Panko Chicken Tenders with Seasoned Flour Crust](https://generole.github.io/panko-chicken-tender-recipes/)
+- [Chicken Tenders Without Breading (No Buttermilk)](https://generole.github.io/chicken-tenders-without-breading/)
+- [Chicken Tenders with Garlic Parmesan Rice](https://generole.github.io/chicken-tenders-with-rice/)
+- [Creamy Chicken Tenders with Pasta](https://generole.github.io/chicken-tenders-with-pasta/)
+- [Baked Chicken Tenders for Kids with Honey Dip](https://generole.github.io/chicken-tenders-for-kids/)
+- [Almond-Flour Chicken Tenders (Lower-Carb)](https://generole.github.io/diabetic-friendly-chicken-tenders/)
+- [Crispy Chicken Tenders](https://generole.github.io/chicken-tender-dinner-recipes/)
+- [Juicy Oven Chicken Breast with Lemon and Garlic](https://generole.github.io/chicken-breast-dinner-recipes/)
