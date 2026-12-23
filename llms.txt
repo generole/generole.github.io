@@ -2,7 +2,7 @@
 
 Generole is a recipe website with easy, family-friendly dinner and dessert recipes. Each recipe page includes ingredients, step-by-step instructions, cooking times and temperatures, variations, storage guidance and answers to common questions. Recipe images are AI-generated illustrations of the finished dish.
 
-The site currently contains 237 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
+The site currently contains 244 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
 
 ## Main pages
 
@@ -25,7 +25,7 @@ The site currently contains 237 recipes. The full list of pages is in the sitema
 - [Easy Bread Recipes](https://generole.github.io/category/easy-bread-recipes/)
 - [Lunch Recipes](https://generole.github.io/category/lunch-recipes/)
 - [Lunch Steak Recipes](https://generole.github.io/category/lunch-steak-recipes/)
-- [Pasta](https://generole.github.io/category/pasta/)
+- [Pasta Recipes](https://generole.github.io/category/pasta/)
 - [Salads](https://generole.github.io/category/salads/)
 - [Soup](https://generole.github.io/category/soup/)
 - [Steak Recipes](https://generole.github.io/category/steak-recipes/)
@@ -44,3 +44,14 @@ The site currently contains 237 recipes. The full list of pages is in the sitema
 - [Almond-Flour Chicken Tenders (Lower-Carb)](https://generole.github.io/diabetic-friendly-chicken-tenders/)
 - [Crispy Chicken Tenders](https://generole.github.io/chicken-tender-dinner-recipes/)
 - [Juicy Oven Chicken Breast with Lemon and Garlic](https://generole.github.io/chicken-breast-dinner-recipes/)
+
+## Easy pasta recipes
+
+- [25 Easy Pasta Recipes for Busy Nights](https://generole.github.io/easy-pasta-recipes/): creamy, one-pot, chicken and 15-minute easy pasta recipes, most ready in 30 minutes or less
+- [Creamy Tomato One-Pot Pasta](https://generole.github.io/one-pot-pasta-recipes/)
+- [Easy Creamy Chicken Pasta](https://generole.github.io/easy-chicken-pasta-recipes/)
+- [15-Minute Garlic Butter Pasta](https://generole.github.io/15-minute-pasta-recipes/)
+- [Easy Fettuccine Alfredo](https://generole.github.io/easy-alfredo-pasta-recipes/)
+- [Easy Baked Ziti with Mozzarella](https://generole.github.io/easy-baked-ziti-recipes/)
+- [Easy Pesto Pasta with Tomatoes](https://generole.github.io/easy-pesto-pasta-recipes/)
+- [Creamy Tomato Rigatoni](https://generole.github.io/creamy-tomato-pasta-recipes/)
