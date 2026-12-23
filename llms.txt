@@ -2,7 +2,7 @@
 
 Generole is a recipe website with easy, family-friendly dinner and dessert recipes. Each recipe page includes ingredients, step-by-step instructions, cooking times and temperatures, variations, storage guidance and answers to common questions. Recipe images are AI-generated illustrations of the finished dish.
 
-The site currently contains 229 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
+The site currently contains 237 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
 
 ## Main pages
 
