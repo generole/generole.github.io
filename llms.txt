@@ -2,7 +2,7 @@
 
 Generole is a recipe website with easy, family-friendly dinner and dessert recipes. Each recipe page includes ingredients, step-by-step instructions, cooking times and temperatures, variations, storage guidance and answers to common questions. Recipe images are AI-generated illustrations of the finished dish.
 
-The site currently contains 244 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
+The site currently contains 251 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
 
 ## Main pages
 
@@ -55,3 +55,14 @@ The site currently contains 244 recipes. The full list of pages is in the sitema
 - [Easy Baked Ziti with Mozzarella](https://generole.github.io/easy-baked-ziti-recipes/)
 - [Easy Pesto Pasta with Tomatoes](https://generole.github.io/easy-pesto-pasta-recipes/)
 - [Creamy Tomato Rigatoni](https://generole.github.io/creamy-tomato-pasta-recipes/)
+
+## Shrimp linguine recipes
+
+- [Shrimp Linguine Recipe, Creamy and Easy](https://generole.github.io/shrimp-linguine/)
+- [Garlic Butter Shrimp Linguine in 20 Minutes](https://generole.github.io/garlic-butter-shrimp-linguine/)
+- [Spicy Shrimp Linguine with Chili Garlic Oil](https://generole.github.io/spicy-shrimp-linguine/)
+- [Shrimp Linguine with Burst Cherry Tomatoes](https://generole.github.io/shrimp-linguine-with-tomatoes/)
+- [Shrimp Linguine with Spinach and Lemon](https://generole.github.io/shrimp-linguine-with-spinach/)
+- [Lemon Shrimp Linguine with Capers](https://generole.github.io/lemon-shrimp-linguine/)
+- [Creamy Cajun Shrimp Linguine](https://generole.github.io/cajun-shrimp-linguine/)
+- [Shrimp Linguine Alfredo, Creamy and Easy](https://generole.github.io/shrimp-linguine-alfredo/)
