@@ -2,7 +2,7 @@
 
 Generole is a recipe website with easy, family-friendly dinner and dessert recipes. Each recipe page includes ingredients, step-by-step instructions, cooking times and temperatures, variations, storage guidance and answers to common questions. Recipe images are AI-generated illustrations of the finished dish.
 
-The site currently contains 251 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
+The site currently contains 259 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
 
 ## Main pages
 
@@ -66,3 +66,14 @@ The site currently contains 251 recipes. The full list of pages is in the sitema
 - [Lemon Shrimp Linguine with Capers](https://generole.github.io/lemon-shrimp-linguine/)
 - [Creamy Cajun Shrimp Linguine](https://generole.github.io/cajun-shrimp-linguine/)
 - [Shrimp Linguine Alfredo, Creamy and Easy](https://generole.github.io/shrimp-linguine-alfredo/)
+
+## January recipes
+
+- [Lemon Herb Salmon with Quinoa and Greens](https://generole.github.io/healthy-dinner-recipes/)
+- [Sheet Pan Lemon Chicken, Potatoes and Green Beans](https://generole.github.io/sheet-pan-dinner-recipes/)
+- [Budget Lentil, Carrot and Rice Skillet](https://generole.github.io/budget-dinner-recipes/)
+- [Ground Turkey, Zucchini and Tomato Skillet](https://generole.github.io/ground-turkey-dinner-recipes/)
+- [Overnight Oats, 5 Easy Flavors](https://generole.github.io/overnight-oats-recipes/)
+- [Whipped Cottage Cheese Bowls, Sweet and Savory](https://generole.github.io/cottage-cheese-recipes/)
+- [White Chocolate Raspberry Blondies](https://generole.github.io/white-chocolate-dessert-recipes/)
+- [Easy Mango Berry Smoothie](https://generole.github.io/smoothie-recipes/)
