@@ -2,7 +2,7 @@
 
 Generole is a recipe website with easy, family-friendly dinner and dessert recipes. Each recipe page includes ingredients, step-by-step instructions, cooking times and temperatures, variations, storage guidance and answers to common questions. Recipe images are AI-generated illustrations of the finished dish.
 
-The site currently contains 259 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
+The site currently contains 267 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
 
 ## Main pages
 
@@ -77,3 +77,14 @@ The site currently contains 259 recipes. The full list of pages is in the sitema
 - [Whipped Cottage Cheese Bowls, Sweet and Savory](https://generole.github.io/cottage-cheese-recipes/)
 - [White Chocolate Raspberry Blondies](https://generole.github.io/white-chocolate-dessert-recipes/)
 - [Easy Mango Berry Smoothie](https://generole.github.io/smoothie-recipes/)
+
+## Valentine and January recipes
+
+- [Chicken Marsala for Two](https://generole.github.io/valentines-day-dinner-recipes/)
+- [Chicken and White Bean Skillet with Spinach](https://generole.github.io/high-protein-dinner-recipes/)
+- [Honey Garlic Chicken Meal Prep Bowls](https://generole.github.io/meal-prep-dinner-recipes/)
+- [Lentil, Vegetable and Spinach Soup](https://generole.github.io/healthy-soup-recipes/)
+- [Tomato and Chickpea Shakshuka](https://generole.github.io/protein-breakfast-recipes/)
+- [Chickpea and Spinach Curry](https://generole.github.io/chickpea-dinner-recipes/)
+- [Strawberry Cream Cheese Stuffed French Toast](https://generole.github.io/valentines-day-breakfast-recipes/)
+- [No-Bake Strawberry Cheesecake Cups](https://generole.github.io/pink-dessert-recipes/)
