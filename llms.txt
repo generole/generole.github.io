@@ -2,7 +2,7 @@
 
 Generole is a recipe website with easy, family-friendly dinner and dessert recipes. Each recipe page includes ingredients, step-by-step instructions, cooking times and temperatures, variations, storage guidance and answers to common questions. Recipe images are AI-generated illustrations of the finished dish.
 
-The site currently contains 267 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
+The site currently contains 275 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
 
 ## Main pages
 
@@ -88,3 +88,14 @@ The site currently contains 267 recipes. The full list of pages is in the sitema
 - [Chickpea and Spinach Curry](https://generole.github.io/chickpea-dinner-recipes/)
 - [Strawberry Cream Cheese Stuffed French Toast](https://generole.github.io/valentines-day-breakfast-recipes/)
 - [No-Bake Strawberry Cheesecake Cups](https://generole.github.io/pink-dessert-recipes/)
+
+## Canned chicken recipes
+
+- [9 Easy Canned Chicken Recipes](https://generole.github.io/canned-chicken-recipes/)
+- [Canned Chicken Salad, Creamy and Easy](https://generole.github.io/canned-chicken-salad/)
+- [Buffalo Chicken Dip with Canned Chicken](https://generole.github.io/buffalo-chicken-dip/)
+- [Canned Chicken Quesadillas in 20 Minutes](https://generole.github.io/canned-chicken-quesadillas/)
+- [Canned Chicken Noodle Soup in 30 Minutes](https://generole.github.io/canned-chicken-noodle-soup/)
+- [White Chicken Chili with Canned Chicken](https://generole.github.io/white-chicken-chili/)
+- [Canned Chicken Enchiladas, Cheesy and Easy](https://generole.github.io/canned-chicken-enchiladas/)
+- [Crispy Canned Chicken Patties](https://generole.github.io/canned-chicken-patties/)
