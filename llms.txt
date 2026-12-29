@@ -2,7 +2,7 @@
 
 Generole is a recipe website with easy, family-friendly dinner and dessert recipes. Each recipe page includes ingredients, step-by-step instructions, cooking times and temperatures, variations, storage guidance and answers to common questions. Recipe images are AI-generated illustrations of the finished dish.
 
-The site currently contains 275 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
+The site currently contains 283 recipes. The full list of pages is in the sitemap: https://generole.github.io/sitemap.xml
 
 ## Main pages
 
@@ -99,3 +99,14 @@ The site currently contains 275 recipes. The full list of pages is in the sitema
 - [White Chicken Chili with Canned Chicken](https://generole.github.io/white-chicken-chili/)
 - [Canned Chicken Enchiladas, Cheesy and Easy](https://generole.github.io/canned-chicken-enchiladas/)
 - [Crispy Canned Chicken Patties](https://generole.github.io/canned-chicken-patties/)
+
+## Poutine recipes
+
+- [Poutine Recipe, Classic Canadian Style](https://generole.github.io/poutine-recipe/)
+- [Poutine Gravy Recipe, Rich and Glossy](https://generole.github.io/poutine-gravy-recipe/)
+- [Easy Poutine with Mozzarella](https://generole.github.io/easy-poutine-recipe/)
+- [Chicken Poutine with Grilled Chicken](https://generole.github.io/chicken-poutine/)
+- [Ground Beef Poutine](https://generole.github.io/ground-beef-poutine/)
+- [Pulled Pork Poutine](https://generole.github.io/pulled-pork-poutine/)
+- [Tater Tot Poutine](https://generole.github.io/tater-tot-poutine/)
+- [Gluten-Free Poutine](https://generole.github.io/gluten-free-poutine/)
